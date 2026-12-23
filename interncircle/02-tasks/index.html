@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en-IN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Daylist • A local task list. Part of Hassan Khan’s web development portfolio."
+    />
+    <title>A local task list • Daylist</title>
+    <link rel="icon" href="../mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../base.css" />
+    <script type="module" src="app.js"></script>
+  </head>
+  <body class="p02">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="wrap top">
+      <a class="logo" href="./"><span class="sign" aria-hidden="true"></span>Daylist</a
+      ><a class="quiet" href="../">All projects ↗</a>
+    </header>
+    <main id="main" class="wrap" tabindex="-1">
+      <div class="narrow">
+        <p class="eyebrow" id="today">Daily planner</p>
+        <h1>Today’s list</h1>
+        <div class="panel stack">
+          <form id="new" class="row">
+            <label for="task" class="sr">New task</label
+            ><input
+              id="task"
+              required
+              maxlength="120"
+              autocomplete="off"
+              placeholder="What needs doing?"
+            /><button>Add task</button>
+          </form>
+          <div class="spread">
+            <span id="summary" role="status"></span
+            ><button class="ghost mini" id="clear">Clear completed</button>
+          </div>
+          <meter id="progress" aria-label="Tasks finished" min="0" max="1" value="0"></meter>
+          <div id="filters" class="actions">
+            <button class="mini" aria-pressed="true">All</button
+            ><button class="mini" aria-pressed="false">Open</button
+            ><button class="mini" aria-pressed="false">Done</button>
+          </div>
+          <ul id="tasks"></ul>
+          <p class="empty" id="empty">Add a task to get started.</p>
+        </div>
+        <p class="muted block">Your list stays in this browser.</p>
+      </div>
+    </main>
+    <footer class="wrap foot">
+      <a href="../">← All projects</a><small>Hassan Khan &nbsp; / &nbsp; 02 of 12</small>
+    </footer>
+  </body>
+</html>

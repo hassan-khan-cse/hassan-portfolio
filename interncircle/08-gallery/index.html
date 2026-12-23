@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en-IN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Orbit • Space photography. Part of Hassan Khan’s web development portfolio."
+    />
+    <title>Space photography • Orbit</title>
+    <link rel="icon" href="../mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../base.css" />
+    <script type="module" src="app.js"></script>
+  </head>
+  <body class="p08">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="wrap top">
+      <a class="logo" href="./"><span class="sign" aria-hidden="true"></span>Orbit</a
+      ><a class="quiet" href="../">All projects ↗</a>
+    </header>
+    <main id="main" class="wrap" tabindex="-1">
+      <p class="eyebrow">Image archive · 01</p>
+      <h1>Beyond the horizon</h1>
+      <p class="lead">
+        A tour of Earth, the Moon and Mars through six NASA photographs. Select an image for a
+        closer look.
+      </p>
+      <div class="spread block">
+        <div class="actions" id="tabs">
+          <button aria-pressed="true" class="mini">All</button
+          ><button aria-pressed="false" class="mini">Earth</button
+          ><button aria-pressed="false" class="mini">Moon</button
+          ><button aria-pressed="false" class="mini">Mars</button>
+        </div>
+        <span id="count" role="status"></span>
+      </div>
+      <div id="gallery" class="grid"></div>
+      <dialog id="viewer" aria-labelledby="title">
+        <div class="spread">
+          <h2 id="title">Photo</h2>
+          <form method="dialog"><button autofocus class="mini ghost">Close</button></form>
+        </div>
+        <img id="large" width="920" height="680" alt="" />
+        <p id="credit" aria-live="polite"></p>
+        <div class="spread block">
+          <button id="prev">← Previous</button><button id="next">Next →</button>
+        </div>
+      </dialog>
+      <p class="space muted">
+        Educational gallery. Images courtesy of NASA and the teams credited under each photograph.
+        <a href="https://www.nasa.gov/nasa-brand-center/images-and-media/">Image guidelines</a>
+      </p>
+    </main>
+    <footer class="wrap foot">
+      <a href="../">← All projects</a><small>Hassan Khan &nbsp; / &nbsp; 08 of 12</small>
+    </footer>
+  </body>
+</html>

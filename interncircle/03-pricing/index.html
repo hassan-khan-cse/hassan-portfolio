@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en-IN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Folio Press • Plan comparison. Part of Hassan Khan’s web development portfolio."
+    />
+    <title>Plan comparison • Folio Press</title>
+    <link rel="icon" href="../mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../base.css" />
+    <script type="module" src="app.js"></script>
+  </head>
+  <body class="p03">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="wrap top">
+      <a class="logo" href="./"><span class="sign" aria-hidden="true"></span>Folio Press</a
+      ><a class="quiet" href="../">All projects ↗</a>
+    </header>
+    <main id="main" class="wrap" tabindex="-1">
+      <p class="eyebrow">Independent publishing</p>
+      <h1>Make room for readers.</h1>
+      <p class="lead">
+        Compare plans for your publication. Choose annual billing and pay for ten months instead of
+        twelve.
+      </p>
+      <div class="row block">
+        <button id="year" role="switch" aria-checked="false" aria-label="Yearly billing">
+          Monthly billing</button
+        ><span class="muted" id="hint" role="status">Prices in INR per month.</span>
+      </div>
+      <div class="grid space stretch">
+        <article data-fee="249" class="panel plan">
+          <h2>Solo</h2>
+          <p>For a single writer.</p>
+          <p class="block"><span class="price">₹249</span> <small>/ month</small></p>
+          <ul>
+            <li>One publication</li>
+            <li>1,000 readers</li>
+            <li>Email support</li>
+          </ul>
+          <button>Preview Solo</button>
+        </article>
+        <article data-fee="599" class="panel plan featured tint">
+          <span class="ribbon">Most popular</span>
+          <h2>Studio</h2>
+          <p>For a small editorial team.</p>
+          <p class="block"><span class="price">₹599</span> <small>/ month</small></p>
+          <ul>
+            <li>Three publications</li>
+            <li>10,000 readers</li>
+            <li>Shared drafts and reviews</li>
+          </ul>
+          <button>Preview Studio</button>
+        </article>
+        <article data-fee="1199" class="panel plan">
+          <h2>Press</h2>
+          <p>For growing publishers.</p>
+          <p class="block"><span class="price">₹1199</span> <small>/ month</small></p>
+          <ul>
+            <li>Ten publications</li>
+            <li>50,000 readers</li>
+            <li>Custom themes and priority support</li>
+          </ul>
+          <button>Preview Press</button>
+        </article>
+      </div>
+      <dialog id="details" aria-labelledby="heading" class="stack">
+        <h2 id="heading">Plan preview</h2>
+        <p id="cost"></p>
+        <p class="muted">This is a demo. No account or payment is needed.</p>
+        <form method="dialog"><button>Close</button></form>
+      </dialog>
+    </main>
+    <footer class="wrap foot">
+      <a href="../">← All projects</a><small>Hassan Khan &nbsp; / &nbsp; 03 of 12</small>
+    </footer>
+  </body>
+</html>

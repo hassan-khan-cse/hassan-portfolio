@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en-IN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Field Notes • A list that survives a reload. Part of Hassan Khan’s web development portfolio."
+    />
+    <title>A list that survives a reload • Field Notes</title>
+    <link rel="icon" href="../mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../base.css" />
+  </head>
+  <body class="p06">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="wrap top">
+      <a class="logo" href="./"><span class="sign" aria-hidden="true"></span>Field Notes</a
+      ><a class="quiet" href="../">All projects ↗</a>
+    </header>
+    <main id="main" class="wrap" tabindex="-1">
+      <p class="eyebrow">Engineering · Field Notes / 02</p>
+      <h1>A list that survives a reload</h1>
+      <div class="split space">
+        <article class="prose stack">
+          <p>
+            A browser tab disappears easily. A useful checklist keeps the task text and completion
+            state together, so a reload restores the same list a person was working through.
+          </p>
+          <h2>Write one snapshot</h2>
+          <p>
+            Keep an array in memory. Save the array as JSON every time a task changes. Use a
+            versioned key so later changes to the format do not surprise returning visitors.
+          </p>
+          <h2>Plan for failure</h2>
+          <p>
+            Storage can be restricted and old data can become unreadable. Start safely with an empty
+            list, tell the reader when saving fails and keep the current tab usable.
+          </p>
+          <a class="quiet" href="./">← All stories</a>
+        </article>
+        <aside class="stack">
+          <h2>Read next</h2>
+          <p><a href="story-1.html">What belongs in a quote request?</a></p>
+          <p><a href="story-3.html">A label outlasts a placeholder</a></p>
+          <p><a href="story-4.html">Start with the empty cart</a></p>
+        </aside>
+      </div>
+    </main>
+    <footer class="wrap foot">
+      <a href="../">← All projects</a><small>Hassan Khan &nbsp; / &nbsp; 06 of 12</small>
+    </footer>
+  </body>
+</html>

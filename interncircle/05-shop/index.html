@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en-IN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Form Press • Art print shop. Part of Hassan Khan’s web development portfolio."
+    />
+    <title>Art print shop • Form Press</title>
+    <link rel="icon" href="../mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../base.css" />
+    <script type="module" src="app.js"></script>
+  </head>
+  <body class="p05">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="wrap top">
+      <a class="logo" href="./"><span class="sign" aria-hidden="true"></span>Form Press</a
+      ><button id="open" aria-haspopup="dialog">Cart (0)</button>
+    </header>
+    <main id="main" class="wrap" tabindex="-1">
+      <p class="eyebrow">Edition 01 · Fine art prints</p>
+      <h1>Colour for your walls.</h1>
+      <p class="lead">Six geometric studies. A3 on uncoated paper.</p>
+      <p id="msg" class="block" role="status">Your cart is empty.</p>
+      <div id="products" class="grid"></div>
+      <dialog id="cart" aria-labelledby="title" class="stack">
+        <div class="spread">
+          <h2 id="title">Your cart</h2>
+          <form method="dialog"><button class="ghost mini">Close</button></form>
+        </div>
+        <div id="items"></div>
+        <div id="sum" class="spread line" role="status"></div>
+        <button id="preview">Preview checkout</button>
+        <p class="muted">Demo store. No orders or payments will be taken.</p>
+      </dialog>
+    </main>
+    <footer class="wrap foot">
+      <a href="../">← All projects</a><small>Hassan Khan &nbsp; / &nbsp; 05 of 12</small>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en-IN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Watchlist • Search series. Part of Hassan Khan’s web development portfolio."
+    />
+    <title>Search series • Watchlist</title>
+    <link rel="icon" href="../mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../base.css" />
+    <script type="module" src="app.js"></script>
+  </head>
+  <body class="p11">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="wrap top">
+      <a class="logo" href="./"><span class="sign" aria-hidden="true"></span>Watchlist</a
+      ><a class="quiet" href="https://www.tvmaze.com/">Data by TVmaze ↗</a>
+    </header>
+    <main id="main" class="wrap" tabindex="-1">
+      <p class="eyebrow">TV guide / Series</p>
+      <h1>Find your next show.</h1>
+      <form id="find" class="row">
+        <label class="sr" for="query">Search TV shows</label
+        ><input
+          id="query"
+          name="q"
+          type="search"
+          autocomplete="off"
+          maxlength="90"
+          placeholder="Try The Office or Dark"
+        /><button>Search</button><a class="btn ghost" href="?saved=1" id="saved">Favourites</a>
+      </form>
+      <p class="block" role="status" id="info">Type at least two characters to search.</p>
+      <div id="results" class="grid stretch"></div>
+    </main>
+    <footer class="wrap foot">
+      <a href="../">All projects</a
+      ><small
+        >TV data from <a href="https://www.tvmaze.com/">TVmaze</a> ·
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA</a></small
+      >
+    </footer>
+  </body>
+</html>

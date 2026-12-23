@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en-IN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Mend Studio • Contact · Bicycle repairs. Part of Hassan Khan’s web development portfolio."
+    />
+    <title>Contact · Bicycle repairs • Mend Studio</title>
+    <link rel="icon" href="../mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../base.css" />
+    <script type="module" src="app.js"></script>
+  </head>
+  <body class="p10">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="wrap top">
+      <a class="logo" href="./"><span class="sign" aria-hidden="true"></span>Mend Studio</a>
+      <nav aria-label="Main" class="nav">
+        <a href="index.html">Home</a><a href="services.html">Services</a
+        ><a href="about.html">About</a><a href="gallery.html">Gallery</a
+        ><a href="contact.html" aria-current="page">Contact</a>
+      </nav>
+    </header>
+    <main id="main" class="wrap" tabindex="-1">
+      <div class="pair">
+        <section>
+          <p class="eyebrow">Plan a visit</p>
+          <h1>Talk to the workshop</h1>
+          <p class="lead">Tuesday to Sunday, 9 am to 6 pm.</p>
+          <p class="block">
+            This demo creates a repair note on your device. It does not send a message or book a
+            visit.
+          </p>
+        </section>
+        <form class="panel stack" id="note">
+          <h2>Repair note</h2>
+          <div>
+            <label for="bike">Bicycle type</label
+            ><select id="bike">
+              <option>City bike</option>
+              <option>Road bike</option>
+              <option>Mountain bike</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div>
+            <label for="issue">What needs attention?</label
+            ><textarea required rows="4" maxlength="400" id="issue"></textarea>
+          </div>
+          <button>Preview note</button>
+          <p id="preview" role="status"></p>
+        </form>
+      </div>
+    </main>
+    <footer class="wrap foot">
+      <small>Mend Studio · Fictional workshop in Delhi</small><a href="../">All projects ↗</a>
+    </footer>
+  </body>
+</html>

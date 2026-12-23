@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en-IN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Skyline • Five-day forecast. Part of Hassan Khan’s web development portfolio."
+    />
+    <title>Five-day forecast • Skyline</title>
+    <link rel="icon" href="../mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../base.css" />
+    <script type="module" src="app.js"></script>
+  </head>
+  <body class="p04">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="wrap top">
+      <a class="logo" href="./"><span class="sign" aria-hidden="true"></span>Skyline</a
+      ><a class="quiet" href="../">All projects ↗</a>
+    </header>
+    <main id="main" class="wrap" tabindex="-1">
+      <p class="eyebrow">Local conditions</p>
+      <h1>Weather nearby</h1>
+      <form id="search" class="row narrow" style="margin-left: 0">
+        <label class="sr" for="city">City or town</label
+        ><input
+          type="search"
+          id="city"
+          required
+          maxlength="80"
+          placeholder="Search a city"
+          value="Delhi"
+        /><button>Get forecast</button>
+      </form>
+      <div class="actions block" id="cities">
+        <button type="button" class="mini ghost">Delhi</button
+        ><button type="button" class="mini ghost">Mumbai</button
+        ><button type="button" class="mini ghost">London</button
+        ><button type="button" class="mini ghost">Tokyo</button>
+      </div>
+      <p id="notice" role="status"></p>
+      <section class="space" id="results" hidden>
+        <div class="weather panel spread">
+          <div>
+            <h2 id="location"></h2>
+            <p id="date"></p>
+          </div>
+          <div>
+            <strong id="temp" style="font-size: 3rem"></strong>
+            <p id="condition"></p>
+          </div>
+        </div>
+        <h2 class="space">Five-day outlook</h2>
+        <div class="grid forecast stretch" id="days"></div>
+      </section>
+      <p class="muted space">
+        Local time at the selected city. Highs and lows in °C.
+        <a href="https://open-meteo.com/">Weather data by Open-Meteo</a> ·
+        <a href="https://www.geonames.org/">GeoNames</a>
+      </p>
+    </main>
+    <footer class="wrap foot">
+      <a href="../">← All projects</a><small>Hassan Khan &nbsp; / &nbsp; 04 of 12</small>
+    </footer>
+  </body>
+</html>

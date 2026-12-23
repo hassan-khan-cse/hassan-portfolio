@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en-IN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Join the club • Accessible registration. Part of Hassan Khan’s web development portfolio."
+    />
+    <title>Accessible registration • Join the club</title>
+    <link rel="icon" href="../mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../base.css" />
+    <script type="module" src="app.js"></script>
+  </head>
+  <body class="p07">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="wrap top">
+      <a class="logo" href="./"><span class="sign" aria-hidden="true"></span>Join the club</a
+      ><a class="quiet" href="../">All projects ↗</a>
+    </header>
+    <main id="main" class="wrap" tabindex="-1">
+      <div class="hero">
+        <div>
+          <p class="eyebrow">Weekend reading group</p>
+          <h1 class="serif">A chapter at a time.</h1>
+          <p class="lead">
+            Try the sign-up form with fictional details. Use a made-up password. Nothing is stored
+            or sent.
+          </p>
+        </div>
+        <form novalidate class="panel" id="join" autocomplete="off">
+          <h2>Sign up</h2>
+          <p class="muted block">All fields are required.</p>
+          <label for="name">Full name</label
+          ><input required id="name" type="text" autocomplete="off" aria-describedby="nameError" />
+          <p class="error" aria-live="polite" id="nameError"></p>
+          <label for="email">Email address</label
+          ><input
+            required
+            id="email"
+            type="email"
+            autocomplete="off"
+            aria-describedby="emailError"
+          />
+          <p class="error" aria-live="polite" id="emailError"></p>
+          <label for="password">Password</label>
+          <p class="muted" id="rule">Use 8 or more characters with a letter and a number.</p>
+          <input
+            required
+            id="password"
+            type="password"
+            autocomplete="new-password"
+            aria-describedby="rule strength passwordError"
+          />
+          <p class="error" aria-live="polite" id="passwordError"></p>
+          <meter aria-label="Password strength" min="0" max="4" value="0"></meter>
+          <p id="strength" class="muted" role="status">Strength not measured</p>
+          <label for="confirm">Confirm password</label
+          ><input
+            required
+            id="confirm"
+            type="password"
+            autocomplete="new-password"
+            aria-describedby="confirmError"
+          />
+          <p class="error" aria-live="polite" id="confirmError"></p>
+          <button>Check sign-up</button>
+          <p role="status" id="summary" class="block"></p>
+        </form>
+      </div>
+    </main>
+    <footer class="wrap foot">
+      <a href="../">← All projects</a><small>Hassan Khan &nbsp; / &nbsp; 07 of 12</small>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en-IN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Hassan Khan • Daylist case study. Part of Hassan Khan’s web development portfolio."
+    />
+    <title>Daylist case study • Hassan Khan</title>
+    <link rel="icon" href="../mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../base.css" />
+  </head>
+  <body class="p12">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="wrap top">
+      <a class="logo" href="./"><span class="sign" aria-hidden="true"></span>Hassan Khan</a>
+      <nav class="nav" aria-label="Portfolio">
+        <a href="index.html">Home</a><a href="projects.html" aria-current="page">Projects</a
+        ><a href="about.html">About</a>
+      </nav>
+    </header>
+    <main id="main" class="wrap" tabindex="-1">
+      <div class="narrow stack">
+        <p class="eyebrow">Case study 01 / Daylist</p>
+        <h1>A checklist that remembers</h1>
+        <a class="btn" href="../02-tasks/">Try Daylist ↗</a>
+        <section class="line">
+          <h2>Problem</h2>
+          <p class="lead">
+            A task list should survive a closed tab without asking someone to create an account.
+          </p>
+        </section>
+        <section class="line">
+          <h2>Process</h2>
+          <p class="lead">
+            The form handles both Enter and the Add button. It stores an array in localStorage, then
+            derives the completion count and filtered view from that array. Task text is added as
+            text nodes.
+          </p>
+        </section>
+        <section class="line">
+          <h2>Result</h2>
+          <p class="lead">
+            The same checklist can be reopened in the same browser, with pending and completed items
+            shown separately. The app can still run in memory when storage is blocked.
+          </p>
+        </section>
+        <section class="line">
+          <h2>Next step</h2>
+          <p class="lead">
+            Add an undo step for accidental deletions and test synchronisation across two tabs.
+          </p>
+        </section>
+        <a href="projects.html">← All projects</a>
+      </div>
+    </main>
+    <footer class="wrap foot">
+      <a href="https://github.com/hassan-khan-cse">GitHub ↗</a
+      ><a href="https://www.linkedin.com/in/hassan-khan-2756bb432/">LinkedIn ↗</a
+      ><small>Hassan Khan · Delhi</small>
+    </footer>
+  </body>
+</html>
